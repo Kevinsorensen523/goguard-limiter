@@ -1,0 +1,16 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test output
+*.test
+
+# Go build directories
+bin/
+
+# Editor files
+*.swp
+.DS_Store
